@@ -83,7 +83,7 @@ Again, the default is to strip whitespaces and downcase the headers, because ORM
 
 The keyword `:none` disables any defaults for `header_transformations`, before we specify `:keys_as_strings`.
 
-## But I have a crazy binary format
+## But I have a crazy Binary Format
 
 There are a couple of database dump formats, which are basically CSV files, but with pretty exotic values for column-separator and row-separator.
 
