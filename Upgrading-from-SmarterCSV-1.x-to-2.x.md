@@ -46,10 +46,10 @@ either by using pre-defined ones, or you can even create your own Procs to do cu
 
 [Transmogrify my Data](https://github.com/tilo/smarter_csv/wiki/Transmogrify-my-Data) contains more details about this.
 
-### SmarterCSV 2.x New Defaults
+### SmarterCSV 2.x Defaults
 
 ```
-  BASE_TRANSFORMATIONS = {
+  {
     header_transformations: [:keys_as_symbols],
     header_validations:   [ :unique_headers ],
     data_transformations: [ :replace_blank_with_nil ],
@@ -62,7 +62,7 @@ either by using pre-defined ones, or you can even create your own Procs to do cu
 ### SmarterCSV 1.x Backwards Compatible Mode
 
 ```
-  V1_TRANSFORMATIONS = {
+  {
      header_transformations: [:keys_as_symbols],
      header_validations: [:unique_headers],
      data_transformations: [ :replace_blank_with_nil ],
