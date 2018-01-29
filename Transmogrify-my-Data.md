@@ -64,13 +64,14 @@ You can always define your own custom Procs.
 
 ```
 camelcase_headers = Proc.new {|headers|
-  headers.map{|x| x.strip.downcase.gsub(%r{#{@options[:quote_char]}}, '').gsub(/(\s|\-)+/,'_').split('_').map(&:capitalize).join }
+  headers.map{|x| x.strip.downcase.gsub(/(\s|\-)+/,'_').split('_').map(&:capitalize).join }
 }
 
 options = {
   header_transformations: [:none, camelcase_headers ]
 }
 data = SmarterCSV.process('/tmp/test.csv', options)
+ => [{"Category"=>"Red", "FirstName"=>"John", "Age"=>"35"}]
 ```
 
 
