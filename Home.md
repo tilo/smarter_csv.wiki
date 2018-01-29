@@ -3,5 +3,18 @@ SmarterCSV 2 is a Ruby Gem for smarter importing of CSV Files as Arrays of Hashe
 Contents
 * [Getting Started](https://github.com/tilo/smarter_csv/wiki/Getting-Started)
 * [The Basics](https://github.com/tilo/smarter_csv/wiki/The-Basics)
+
+* [Transmogrify my Data]()
+
+* [Header Transformations]()
+* [Header Validations]()
+* [Data Transformations]()
+* [Hash Transformations]()
+* [Hash Validations]()
+
+* [Customize any Transformations or Validations]()
+
+
 * Error Handling
+
 * Parallel Processing
