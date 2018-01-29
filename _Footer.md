@@ -1,1 +1,0 @@
-**Next:** [The Basics](https://github.com/tilo/smarter_csv/wiki/The-Basics)
