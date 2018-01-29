@@ -4,7 +4,7 @@ If you have a vanilla CSV file which is comma separated, and has standard line e
 
 ```
 $ cat  /tmp/test.csv
-"CATEGORY " ," NAME" , " AGE "
+"CATEGORY " ," FIRST  NAME" , " AGE "
  "Red","John" , " 34 "
 ```
 
@@ -12,7 +12,7 @@ Reading and processing the CSV file is straight-forward, and you get an array of
 
 ```
 data = SmarterCSV.process( filename )
- => [{:category=>"Red", :name=>"John", :age=>"34"}]
+ => [{:category=>"Red", :first_name=>"John", :age=>"34"}]
 ```
 
 You will notice that the sample CSV file had a couple of extra spaces, which were stripped off, and the fields from the header line were converted into Ruby symbols.  This is the default behavior, assuming that you want to hand this data to an ORM, but this behavior can be overwritten.
@@ -50,6 +50,22 @@ Another default behavior of SmarterCSV is that it will remove any key/value pair
 You'll also notice that there is a way to get any errors or warnings which may occur during processing.
 In this case, there was no data in line 3 - all the values were empty.
 
+## But my CSV Files are not Comma-Separated
+
+```
+cat /tmp/test2.csv
+"CATEGORY";"FIRST--NAME";"AGE"
+"Red";"John";"35"
+```
+
+To read this file, we just need to tell SmarterCSV which column-separator `col_sep` to use.
+
+```
+data = SmarterCSV.process('/tmp/test.csv', {col_sep: ';'})
+ => [{:category=>"Red", :first_name=>"John", :age=>"35"}]
+```
+
+Notice how the double-dash becomes an underscore in `:first_name`.
 
 ## But I don't want Symbols as Keys
 
@@ -57,7 +73,7 @@ If you don't want symbols as Keys, you can just pass this option in:
 
 ```
 data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none, :keys_as_strings]})
- => [{"category"=>"Red", "name"=>"John", "age"=>"35"}]
+ => [{"category"=>"Red", "first_name"=>"John", "age"=>"35"}]
 ```
 
 Again, the default is to strip whitespaces and downcase the headers, because ORMs in Ruby have lower-case attribute names.
@@ -68,7 +84,7 @@ The keyword `:none` disables any defaults for `header_transformations`, before w
 
 ```
 data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none]})
- => [{"CATEGORY "=>"Red", " NAME"=>"John", " AGE "=>"35"}]
+ => [{"CATEGORY "=>"Red", " FIRST  NAME"=>"John", " AGE "=>"35"}]
 ```
 
 Congrats! Now you have to strip those spaces yourself 😛 🎉 
