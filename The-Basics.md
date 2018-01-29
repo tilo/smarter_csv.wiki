@@ -48,7 +48,7 @@ $ irb
   => {}
 ```
 
-Another default behavior of SmarterCSV is that it will remove any key/value pairs from the result hash if the value is nil or an empty string. The reasoning here is that if you would update a database record containing valid data with and empty string, you would destroy data. SmarterCSV is trying to be safe here, and avoid this scenario by default. But this default behavior can be changed if needed.
+Another default behavior of SmarterCSV is that it will remove any key/value pairs from the result hash if the value is nil or an empty string. The reasoning here is that if you would update a database record containing valid data with an empty string, you would destroy data. SmarterCSV is trying to be safe here, and avoid this scenario by default. But this default behavior can be changed if needed.
 
 You'll also notice that there is a way to get any errors or warnings which may occur during processing.
 In this case, there was no data in line 3 - all the values were empty.
@@ -82,6 +82,29 @@ data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none, :key
 Again, the default is to strip whitespaces and downcase the headers, because ORMs in Ruby have lower-case attribute names.
 
 The keyword `:none` disables any defaults for `header_transformations`, before we specify `:keys_as_strings`.
+
+## But I have a crazy binary format
+
+There are a couple of database dump formats, which are basically CSV files, but with pretty exotic values for column-separator and row-separator.
+
+SmarterCSV can easily read these files, if configured correctly:
+
+```
+filename = '/tmp/strange_db_dump'   # a file with CRTL-A as col_separator, and with CTRL-B\n as record_separator (hello iTunes!)
+options = {
+  :col_sep => "\cA", :row_sep => "\cB\n", :comment_regexp => /^#/,
+  :chunk_size => 100 , :key_mapping => {:export_date => nil, :name => :genre}
+}
+n = SmarterCSV.process(filename, options) do |chunk|
+    Resque.enque( ResqueWorkerClass, chunk ) # pass chunks of CSV-data to Resque workers for parallel processing
+end
+=> returns number of chunks
+```
+
+This has a few more advanced options, like `:chunk_size` and `:key_mapping`, but for the purpose of this example just note that the column-separator was set to `"\cA"` which is equivalent to `\001`, 
+and the row-seprator was set to `"\cB"` which is equivalent to `\002`.
+We also ignore any lines which start with the comment regular expression `/^#/`.
+
 
 ## But I want the RAW headers!
 
