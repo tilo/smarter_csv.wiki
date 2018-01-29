@@ -92,8 +92,7 @@ SmarterCSV can easily read these files, if configured correctly:
 ```
 filename = '/tmp/strange_db_dump'   # a file with CRTL-A as col_separator, and with CTRL-B\n as record_separator (hello iTunes!)
 options = {
-  :col_sep => "\cA", :row_sep => "\cB\n", :comment_regexp => /^#/,
-  :chunk_size => 100 , :key_mapping => {:export_date => nil, :name => :genre}
+  :col_sep => "\cA", :row_sep => "\cB\n", :comment_regexp => /^#/, :chunk_size => 100 
 }
 n = SmarterCSV.process(filename, options) do |chunk|
     Resque.enque( ResqueWorkerClass, chunk ) # pass chunks of CSV-data to Resque workers for parallel processing
@@ -101,7 +100,7 @@ end
 => returns number of chunks
 ```
 
-This has a few more advanced options, like `:chunk_size` and `:key_mapping`, but for the purpose of this example just note that the column-separator was set to `"\cA"` which is equivalent to `\001`, 
+This has an advanced option `:chunk_size`, but for the purpose of this example just note that the column-separator was set to `"\cA"` which is equivalent to `\001`, 
 and the row-seprator was set to `"\cB\n"` which is equivalent to `\002\n`.
 We also ignore any lines which start with the comment regular expression `/^#/`.
 
