@@ -2,6 +2,8 @@ Sometimes you want to do a little bit more than just reading the file in as-is.
 
 SmarterCSV 2.x has new built-in mechanisms to do transformations and validations.
 
+![Transmofrifier](https://vignette.wikia.nocookie.net/candh/images/4/43/Amazing_cardboard.png/revision/latest?cb=20060403112906)
+
 ## When and What? CSV File Processing Sequence
 
 When SmarterCSV processes a CSV file, it first does these two steps:
