@@ -111,7 +111,9 @@ options = {
 
 If a CSV file does not contain both of these headers after transformation, the validation will throw `SmarterCSV::MissingHeaders`.
 
-The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/invalid_headers_spec.rb) has some examples on how to use this.
+The [`invalid_headers_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/invalid_headers_spec.rb) has some examples on how to use this.
+
+As with the header_transformations, you can also define custom header_validations through Procs.
 
 ***
 
