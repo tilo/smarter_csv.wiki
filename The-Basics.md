@@ -53,7 +53,7 @@ In this case, there was no data in line 3 - all the values were empty.
 ## But my CSV Files are not Comma-Separated
 
 ```
-cat /tmp/test2.csv
+$ cat /tmp/test2.csv
 "CATEGORY";"FIRST--NAME";"AGE"
 "Red";"John";"35"
 ```
