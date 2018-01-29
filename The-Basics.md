@@ -102,7 +102,7 @@ end
 ```
 
 This has a few more advanced options, like `:chunk_size` and `:key_mapping`, but for the purpose of this example just note that the column-separator was set to `"\cA"` which is equivalent to `\001`, 
-and the row-seprator was set to `"\cB"` which is equivalent to `\002`.
+and the row-seprator was set to `"\cB\n"` which is equivalent to `\002\n`.
 We also ignore any lines which start with the comment regular expression `/^#/`.
 
 
