@@ -39,5 +39,15 @@ Instead of the following options, there will be a new and more flexible way to t
 ---------------------------------------------------------------------------------------------------------------------------------
 ```
 
+## Transformations and Validations 
+
+SmarterCSV 2.x has a couple of transformations and validations which can be customized, 
+either by using pre-defined ones, or you can even create your own Procs to do custom validations or transformations.
+
+### SmarterCSV 2.x New Defaults
+
+### SmarterCSV 1.x Backwards Compatible Mode
+
+
 
 
