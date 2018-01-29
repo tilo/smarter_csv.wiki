@@ -44,10 +44,32 @@ Instead of the following options, there will be a new and more flexible way to t
 SmarterCSV 2.x has a couple of transformations and validations which can be customized, 
 either by using pre-defined ones, or you can even create your own Procs to do custom validations or transformations.
 
+[Transmogrify my Data](https://github.com/tilo/smarter_csv/wiki/Transmogrify-my-Data) contains more details about this.
+
 ### SmarterCSV 2.x New Defaults
+
+```
+  BASE_TRANSFORMATIONS = {
+    header_transformations: [:keys_as_symbols],
+    header_validations:   [ :unique_headers ],
+    data_transformations: [ :replace_blank_with_nil ],
+    data_validations: [],
+    hash_transformations: [ :strip_spaces, :remove_blank_values ],
+    hash_validations: []
+  }
+```
 
 ### SmarterCSV 1.x Backwards Compatible Mode
 
-
+```
+  V1_TRANSFORMATIONS = {
+     header_transformations: [:keys_as_symbols],
+     header_validations: [:unique_headers],
+     data_transformations: [ :replace_blank_with_nil ],
+     data_validations: [],
+     hash_transformations: [:strip_spaces, :remove_blank_values, :convert_values_to_numeric],
+     hash_validations: []
+  }
+```
 
 
