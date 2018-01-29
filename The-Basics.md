@@ -114,6 +114,6 @@ data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none]})
 
 Congrats! Now you have to strip those spaces yourself 😛 🎉 
 
-
+## Next: [Transmogrify my Data](https://github.com/tilo/smarter_csv/wiki/Transmogrify-my-Data)
 
 
