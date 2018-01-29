@@ -58,6 +58,21 @@ Maps keys from -> to, and can map headers to `nil`, so they can be omitted from 
 
 The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/key_mapping_spec.rb) has some examples on how to use this.
 
+### Custom Procs
+
+You can always define your own custom Procs.
+
+```
+camelcase_headers = Proc.new {|headers|
+  headers.map{|x| x.strip.downcase.gsub(%r{#{@options[:quote_char]}}, '').gsub(/(\s|\-)+/,'_').split('_').map(&:capitalize).join }
+}
+
+options = {
+  header_transformations: [:none, camelcase_headers ]
+}
+data = SmarterCSV.process('/tmp/test.csv', options)
+```
+
 
 ***
 
