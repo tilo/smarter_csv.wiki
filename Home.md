@@ -1,7 +1,6 @@
 SmarterCSV 2 is a Ruby Gem for smarter importing of CSV Files as Arrays of Hashes, suitable for parallel processing with Sidekiq or Resque, as well as direct processing of the resulting hashes with Rails, e.g. ActiveRecord or Mongoid.
 
-## Contents
-
+Contents
 * Getting Started
 * The Basics
 * Error Handling
