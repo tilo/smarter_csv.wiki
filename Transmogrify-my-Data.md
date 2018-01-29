@@ -48,6 +48,8 @@ This is the default behavior, as explained in [The Basics](https://github.com/ti
 
 Similar, but strings. Also explained in [The Basics](https://github.com/tilo/smarter_csv/wiki/The-Basics).
 
+Don't forget to start with `:none`.
+
 ### :key_mapping
 
 With `:key_mapping` you can completely or partially re-map your header keys. 
@@ -55,5 +57,8 @@ With `:key_mapping` you can completely or partially re-map your header keys.
 Maps keys from -> to, and can map headers to `nil`, so they can be omitted from the result hashes.
 
 The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/key_mapping_spec.rb) has some examples on how to use this.
+
+
+***
 
 ![](http://babysatrevenge.weebly.com/uploads/1/0/7/5/10755689/3043677.gif?387)
