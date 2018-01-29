@@ -7,7 +7,7 @@ Some options changed, some options from 1.x are discontinued with different ways
 
 Smarter CSV 1.x was automatically converting CSV column data which had strings with numerical data into Ruby numbers. That's pretty cool, but might not be safe in some cases - so it's now an optional transformation.
 
-## Deprecated 1.x Options: to be replaced in 2.0
+## Discontinued 1.x Options - no longer available in 2.x
 
 In SmarterCSV 1.x there have been a lot of 1-offs and feature creep around these options, and going forward we'll have a simpler, but more flexible way to address these features.
 
@@ -15,7 +15,7 @@ Instead of the following options, there will be a new and more flexible way to t
 
 **Deprecated Options:**
 
-
+```
 | Option                      | Default  |  Explanation                                                                         |
 ---------------------------------------------------------------------------------------------------------------------------------
 | :key_mapping                |   nil    | a hash which maps headers from the CSV file to keys in the result hash               |
@@ -37,5 +37,7 @@ Instead of the following options, there will be a new and more flexible way to t
 | :convert_values_to_numeric  |   true   | converts strings containing Integers or Floats to the appropriate class              |
 |                             |          |      also accepts either {:except => [:key1,:key2]} or {:only => :key3}              |
 ---------------------------------------------------------------------------------------------------------------------------------
+```
+
 
 
