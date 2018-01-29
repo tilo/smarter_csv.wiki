@@ -51,3 +51,28 @@ You'll also notice that there is a way to get any errors or warnings which may o
 In this case, there was no data in line 3 - all the values were empty.
 
 
+## But I don't want Symbols as Keys
+
+If you don't want symbols as Keys, you can just pass this option in:
+
+```
+data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none, :keys_as_strings]})
+ => [{"category"=>"Red", "name"=>"John", "age"=>"35"}]
+```
+
+Again, the default is to strip whitespaces and downcase the headers, because ORMs in Ruby have lower-case attribute names.
+
+The keyword `:none` disables any defaults for `header_transformations`, before we specify `:keys_as_strings`.
+
+## But I want the RAW headers!
+
+```
+data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none]})
+ => [{"CATEGORY "=>"Red", " NAME"=>"John", " AGE "=>"35"}]
+```
+
+Congrats! Now you have to strip those spaces yourself 😛 🎉 
+
+
+
+
