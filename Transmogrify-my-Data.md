@@ -25,12 +25,12 @@ otherwise the Procs you defined will be appended after the defaults.
 When SmarterCSV processes a CSV file, it first does these two steps:
 
 1. Header Transformations, option:  `:header_transformations`
-2. Header Validations, option:  `:header_validations`
+2. Header Validations, option:  `:header_validations`, typically raise an exception
 
-3. Data Transformations, option: `:data_transformations`
+3. Data Transformations, option: `:data_transformations`, for general transformations
 
-4. Hash Transformations, option: `:hash_transformations`
-5. Hash Validations, option: `:hash_validations`
+4. Hash Transformations, option: `:hash_transformations`, when you want to transform specific fields
+5. Hash Validations, option: `:hash_validations`, log errors and warnings
 
 Either of these are implemented as Ruby Procs, and besides the pre-defined Procs you can create your own customer Procs.
 
