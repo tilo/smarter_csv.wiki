@@ -20,22 +20,28 @@ The special symbol `:none` allows you to start from `[]` without any pre-existin
 otherwise the Procs you defined will be appended after the defaults.
 
 
-## When and What? CSV File Processing Sequence
+## How a CSV File is processed
 
-When SmarterCSV processes a CSV file, it first does these two steps:
+When SmarterCSV processes a CSV file, it will do these steps in sequence:
+
+### For the header in the CSV File:
 
 1. Header Transformations, option:  `:header_transformations`
 2. Header Validations, option:  `:header_validations`, typically raise an exception
 
-3. Data Transformations, option: `:data_transformations`, for general transformations
+### For each row of the CSV File:
 
-4. Hash Transformations, option: `:hash_transformations`, when you want to transform specific fields
-5. Hash Validations, option: `:hash_validations`, log errors and warnings
+1. Data Transformations, option: `:data_transformations`, for general transformations
+
+2. Hash Transformations, option: `:hash_transformations`, when you want to transform specific fields
+3. Hash Validations, option: `:hash_validations`, log errors and warnings
 
 Either of these are implemented as Ruby Procs, and besides the pre-defined Procs you can create your own customer Procs.
 
 **Please note that `:header_validations` typically throw a validation error.**
 They are meant to help you bail-out if you determine an incorrect CSV file was uploaded to your application.
+
+The option `:remove_empty_hashes` is evaluated after step 3, and if set to true, it will remove any data hashes which would be empty. Default setting is true.
 
 
 ## Pre-Defined Header Transformations
