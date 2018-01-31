@@ -29,8 +29,8 @@ Either of these 5 transformations/validations are implemented as Ruby Procs, and
 
 ### For the header in the CSV File:
 
-1. Header Transformations, option:  `:header_transformations`
-2. Header Validations, option:  `:header_validations`, typically raise an exception
+1. [Header Transformations](https://github.com/tilo/smarter_csv/wiki/Header-Transformations), option:  `:header_transformations`
+2. [Header Validations](https://github.com/tilo/smarter_csv/wiki/Header-Validations), option:  `:header_validations`, typically raise an exception
 
 **Please note that `:header_validations` typically throw a validation error.**
 They are meant to help you bail-out if you determine an incorrect CSV file was uploaded to your application.
@@ -46,88 +46,6 @@ If you specify `:user_provided_headers`, then the two steps above are not proces
 
 The option `:remove_empty_hashes` is evaluated after step 3, and if set to true, it will remove any data hashes which would be empty. Default setting is true.
 
-
-## Pre-Defined Header Transformations
-
-
-### :none
-
-to disable any pre-existing default settings, so you can start from a clean-slate.
-
-### :keys_as_symbols
-
-This is the default behavior, as explained in [The Basics](https://github.com/tilo/smarter_csv/wiki/The-Basics).
-
-### :keys_as_strings
-
-Similar, but strings. Also explained in [The Basics](https://github.com/tilo/smarter_csv/wiki/The-Basics).
-
-Don't forget to start with `:none`.
-
-### :key_mapping
-
-With `:key_mapping` you can completely or partially re-map your header keys. 
-
-Maps keys from -> to, and can map headers to `nil`, so they can be omitted from the result hashes.
-
-The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/key_mapping_spec.rb) has some examples on how to use this.
-
-## Custom Header Transformations via Procs
-
-You can always define your own custom Procs.
-
-```
-camelcase_headers = Proc.new {|headers|
-  headers.map{|x| x.strip.downcase.gsub(/(\s|\-)+/,'_').split('_').map(&:capitalize).join }
-}
-
-options = {
-  header_transformations: [:none, camelcase_headers ]
-}
-data = SmarterCSV.process('/tmp/test.csv', options)
- => [{"Category"=>"Red", "FirstName"=>"John", "Age"=>"35"}]
-```
-
-## Pre-defined Header Validations
-
-The main reason for `:header_validations` is for you to be able to abort processing the CSV file if the headers are not correct. e.g. if someone uploads an incorrect file to your application.
-
-### :unique_headers
-
-You probably don't want to disable this validation.
-
-It checks what the column headers of your CSV file look after transformation, and throws `SmarterCSV::DuplicateHeaders` if there are duplicates.
-
-```
-employee_id,email,first_name,last_name,email,department
-```
-
-Which of the columns labeled `email` would you like to use for the values in your data hashes?
-For an application this is a no-go, and that's why an exception is thrown.
-
-Note: If you manually process such a file, the `:user_provided_headers` option comes in handy.
-
-### :required_headers
-
-Let's say someone uploads this kind of CSV file:
-
-```
-employee_id,email,first_name,last_name,department
-```
-
-But you really need the `manager_email` column for your application.
-
-```
-options = { 
-  header_validations: [ required_headers: [:email,:manager_email] ]
-}
-```
-
-If a CSV file does not contain both of these headers after transformation, the validation will throw `SmarterCSV::MissingHeaders`.
-
-The [`invalid_headers_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/invalid_headers_spec.rb) has some examples on how to use this.
-
-As with the header_transformations, you can also define custom header_validations through Procs.
 
 ***
 
