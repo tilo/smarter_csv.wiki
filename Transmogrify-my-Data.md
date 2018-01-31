@@ -39,10 +39,10 @@ If you specify `:user_provided_headers`, then the two steps above are not proces
 
 ### For each row of the CSV File:
 
-1. Data Transformations, option: `:data_transformations`, for general transformations
+1. [Data Transformations](https://github.com/tilo/smarter_csv/wiki/Data-Transformations), option: `:data_transformations`, for general transformations
 
-2. Hash Transformations, option: `:hash_transformations`, when you want to transform specific fields
-3. Hash Validations, option: `:hash_validations`, log errors and warnings
+2. [Hash Transformations](https://github.com/tilo/smarter_csv/wiki/Hash-Transformations), option: `:hash_transformations`, when you want to transform specific fields
+3. [Hash Validations](https://github.com/tilo/smarter_csv/wiki/Hash-Validations), option: `:hash_validations`, log errors and warnings
 
 The option `:remove_empty_hashes` is evaluated after step 3, and if set to true, it will remove any data hashes which would be empty. Default setting is true.
 
