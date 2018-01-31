@@ -29,6 +29,8 @@ When SmarterCSV processes a CSV file, it will do these steps in sequence:
 1. Header Transformations, option:  `:header_transformations`
 2. Header Validations, option:  `:header_validations`, typically raise an exception
 
+If you specify `:user_provided_headers`, then the two steps above are not processed.
+
 ### For each row of the CSV File:
 
 1. Data Transformations, option: `:data_transformations`, for general transformations
