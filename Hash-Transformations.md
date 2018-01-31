@@ -1,0 +1,1 @@
+Hash Transformations are your bread & butter
