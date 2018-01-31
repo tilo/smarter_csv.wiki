@@ -17,7 +17,7 @@ header_transformations: [ :none, :keys_as_strings ]
 This way you can define the sequence in which the Procs are applied.
 
 The special symbol `:none` allows you to start from `[]` without any pre-existing default settings, 
-otherwise the Procs you defined will be applied after what is defined in the defaults.
+otherwise the Procs you defined will be appended after the defaults.
 
 
 ## When and What? CSV File Processing Sequence
