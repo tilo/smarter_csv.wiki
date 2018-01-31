@@ -1,0 +1,1 @@
+Hash Validations come in handy if you want to check that data for certain columns is present in a record (required fields)
