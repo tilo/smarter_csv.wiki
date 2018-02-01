@@ -39,3 +39,9 @@ If a CSV file does not contain both of these headers after transformation, the v
 The [`invalid_headers_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/invalid_headers_spec.rb) has some examples on how to use this.
 
 As with the header_transformations, you can also define custom header_validations through Procs.
+
+## Custom Header Validations via Procs
+
+You can always define your own custom Procs to do header validations. 
+
+Check out the sample code in [header_validtions.rb](https://github.com/tilo/smarter_csv/blob/2.0-develop/lib/smarter_csv/header_validations.rb)
