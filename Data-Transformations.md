@@ -5,4 +5,4 @@ You typically don't need to modify the data_transformations - they are mainly us
 
 ### Custom Data Transformations
 
-Here you can find sample code for the pre-defined [data transformations](https://github.com/tilo/smarter_csv/blob/lib/smarter_csv/data_transformations.rb)
+Here you can find sample code for the pre-defined [data transformations](https://github.com/tilo/smarter_csv/lib/smarter_csv/data_transformations.rb)
