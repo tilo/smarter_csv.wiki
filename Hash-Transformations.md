@@ -29,4 +29,4 @@ After you convert some of your fields to Ruby numbers, you can use this transfor
 ### Custom Hash Transformations
 You can define your own custom hash transformations using Ruby Procs.
 
-Here you can find the code for the pre-defined [hash transformations](https://github.com/tilo/smarter_csv/blob/2.0-develop/lib/smarter_csv/hash_transformations.rb)
+Here you can find the code for the pre-defined [hash transformations](https://github.com/tilo/smarter_csv/blob/master/lib/smarter_csv/hash_transformations.rb)
