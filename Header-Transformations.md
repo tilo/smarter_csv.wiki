@@ -22,7 +22,7 @@ With `:key_mapping` you can completely or partially re-map your header keys.
 
 Maps keys from -> to, and can map headers to `nil`, so they can be omitted from the result hashes.
 
-The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/2.0-develop/spec/smarter_csv/key_mapping_spec.rb) has some examples on how to use this.
+The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/master/spec/smarter_csv/key_mapping_spec.rb) has some examples on how to use this.
 
 ## Custom Header Transformations via Procs
 
