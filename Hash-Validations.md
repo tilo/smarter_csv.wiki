@@ -17,4 +17,4 @@ This checks if any of the required fields matches the given regular expression f
 ### Custom Hash Validations
 You can define your own custom hash validations using Ruby Procs.
 
-Here you can find the pre-defined [hash validations](https://github.com/tilo/smarter_csv/blob/2.0-develop/lib/smarter_csv/hash_validations.rb)
+Here you can find the pre-defined [hash validations](https://github.com/tilo/smarter_csv/blob/master/lib/smarter_csv/hash_validations.rb)
