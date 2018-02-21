@@ -33,8 +33,11 @@ There are built-in helpers for numerical values, but these only assume the Ruby 
 
 The country-specific different formats are purposely not covered by SmarterCSV.
 
-e.g. if we would try to implement a built-in way to parse European integers like 123,456 which is really 123456, 
-how could we distinguish that from the float 123.456 in US notation? If we see 123,456, what's the result float or integer?
+If we were to implement a built-in way to parse European floats like 123,456 
+how could we distinguish that from the integer value 123,456 in US notation? 
+So if SmarterCSV would see 123,456, what should the result be? float or integer?
 
-**This is one of the reasons why SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations**, so country-specific formats can be parsed in a user-defined way if so desired.
+This is why SmarterCSV does not handle automatic parsing of floats, integers, money and dates..
+
+**Instead SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations**, so country-specific formats can be parsed in a user-defined way if so desired.
 
