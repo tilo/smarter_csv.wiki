@@ -6,9 +6,9 @@ This Wikipedia page explores how different countries use different [Decimal Sepa
 
 Check out India and China in the examples below.. you can't even assume that numbers are grouped in triplets.
 
-
+```
 |Style	| Countries | 
-|-------+-----------|
+---------------------------------------------------------------------------
 | 1,234,567.89 | Australia, Canada (English-speaking, unofficial), China, Hong Kong, Ireland, Israel, Japan, Korea, Malaysia, Mexico, New Zealand, Pakistan, Philippines, Singapore, Taiwan, Thailand, United Kingdom, United States |
 | 1234567.89 | SI style (English version), Canada (English-speaking), China, Sri Lanka, Switzerland (officially encouraged for currency numbers) |
 | 1234567,89 | SI style (French version), Albania, Austria, Belgium (French), Belgium (Dutch: alternative), Brazil, Bulgaria, Canada (French-speaking), Costa Rica, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Italy, Kosovo, Latin Europe, Netherlands (alternative), Norway, Peru, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, South Africa, Spain (official), Sweden, Switzerland (officially encouraged for non-currency numbers), Ukraine | 
@@ -19,8 +19,8 @@ Check out India and China in the examples below.. you can't even assume that num
 | 1'234'567,89 | Switzerland (handwriting) |
 | 1.234.567'89 | Spain (handwriting) |
 | 123,4567.89 | China (based on powers of 10 000 — see Chinese numerals) |
-|-------+-----------|
-
+---------------------------------------------------------------------------
+```
 How monetary amounts are represented is similarly different from country to country.
 
 # TL/DR
