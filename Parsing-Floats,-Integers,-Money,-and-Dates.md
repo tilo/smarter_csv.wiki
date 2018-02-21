@@ -33,5 +33,5 @@ There are built-in helpers for numerical values, but these only assume the Ruby 
 
 The country-specific different formats are purposely not covered by SmarterCSV.
 
-**This is why SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations, so country-specific formats can be parsed in a user-defined way if so desired.**
+**This is one of the reasons why SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations**, so country-specific formats can be parsed in a user-defined way if so desired.
 
