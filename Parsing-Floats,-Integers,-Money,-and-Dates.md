@@ -22,12 +22,13 @@ Check out India and China in the examples below.. you can't even assume that num
 ---------------------------------------------------------------------------
 ```
 How monetary amounts are represented is similarly different from country to country.
+Besides the numbers being formatted differently, the currency sign can be before or after the numerical value, depending on which country you are in.
 
 # TL/DR
+**SmarterCSV does not automatically parse money, dates, integers and floats**, 
+because there is so much variation in how they can be formatted in different countries.
 
-Because there is so much variation in how money, dates, integers and floats can be formatted in different countries, SmarterCSV does not automatically parse them. 
-
-There are built-in helpers for numerical values, but they only assume the Ruby way of writing number, e.g. 
+There are built-in helpers for numerical values, but these only assume the Ruby way of writing numbers, e.g. 
 123456.78 for floats, and 123456 for integers.
 
 
