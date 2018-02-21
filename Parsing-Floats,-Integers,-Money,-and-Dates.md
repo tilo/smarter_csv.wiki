@@ -41,3 +41,4 @@ This is why SmarterCSV does not handle automatic parsing of floats, integers, mo
 
 **Instead SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations**, so country-specific formats can be parsed in a user-defined way if so desired.
 
+It is probably a good idea to try to strip-off the decimal separators first, and then try to convert the normalized numbers.
