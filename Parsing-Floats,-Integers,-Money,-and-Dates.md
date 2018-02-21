@@ -31,7 +31,7 @@ because there is so much variation in how they can be formatted in different cou
 There are built-in helpers for numerical values, but these only assume the Ruby way of writing numbers, e.g. 
 123456.78 for floats, and 123456 for integers.
 
-**The country-specific different formats are purposely not covered by SmarterCSV. **
+The country-specific different formats are purposely not covered by SmarterCSV.
 
 **This is why SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations, so country-specific formats can be parsed in a user-defined way if so desired.**
 
