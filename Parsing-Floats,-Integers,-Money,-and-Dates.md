@@ -1,0 +1,33 @@
+Floats, Integers, Money, and Dates have one thing in common: their format depends no the locale..
+
+The Wikipedia page explores the different [Date formats by country](https://en.wikipedia.org/wiki/Date_format_by_country) 
+
+This Wikipedia page explores how different countries use different [Decimal Separators](https://en.wikipedia.org/wiki/Decimal_separator) and which character represents the decimal "point".
+
+Check out India and China in the examples below.. you can't even assume that numbers are grouped in triplets.
+
+
+|Style	| Countries | 
++-------+-----------+
+| 1,234,567.89 | Australia, Canada (English-speaking, unofficial), China, Hong Kong, Ireland, Israel, Japan, Korea, Malaysia, Mexico, New Zealand, Pakistan, Philippines, Singapore, Taiwan, Thailand, United Kingdom, United States |
+| 1234567.89 | SI style (English version), Canada (English-speaking), China, Sri Lanka, Switzerland (officially encouraged for currency numbers) |
+| 1234567,89 | SI style (French version), Albania, Austria, Belgium (French), Belgium (Dutch: alternative), Brazil, Bulgaria, Canada (French-speaking), Costa Rica, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Italy, Kosovo, Latin Europe, Netherlands (alternative), Norway, Peru, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, South Africa, Spain (official), Sweden, Switzerland (officially encouraged for non-currency numbers), Ukraine | 
+| 1,234,567·89 | Ireland, Malaysia, Malta, Philippines, Singapore, Taiwan, Thailand, United Kingdom (older, typically hand written)[32] | 
+| 1.234.567,89 | Argentina, Austria, Belgium (Dutch: most common), Bosnia and Herzegovina, Brazil, Chile, Croatia,[33][34] Denmark, Greece, Indonesia, Italy, Netherlands (most common), Portugal, Romania, Russia, Slovenia, Spain,[35] Sweden (not recommended), Turkey | 
+| 12,34,567.89 | Bangladesh, India (see Indian Numbering System) | 
+| 1'234'567.89 | Switzerland (printed, computing, currency, everyday use), Liechtenstein |
+| 1'234'567,89 | Switzerland (handwriting) |
+| 1.234.567'89 | Spain (handwriting) |
+| 123,4567.89 | China (based on powers of 10 000 — see Chinese numerals) |
+
+
+How monetary amounts are represented is similarly different from country to country.
+
+# TL/DR
+
+Because there is so much variation in how money, dates, integers and floats can be formatted in different countries, SmarterCSV does not automatically parse them. 
+
+There are built-in helpers for numerical values, but they only assume the Ruby way of writing number, e.g. 
+123456.78 for floats, and 123456 for integers.
+
+
