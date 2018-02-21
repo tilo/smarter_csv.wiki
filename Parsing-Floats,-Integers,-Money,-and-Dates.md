@@ -35,7 +35,7 @@ The country-specific different formats are purposely not covered by SmarterCSV.
 
 If we were to implement a built-in way to parse European floats like 123,456 
 how could we distinguish that from the integer value 123,456 in US notation? 
-So if SmarterCSV would see 123,456, what should the result be? float or integer?
+So if SmarterCSV would see 123,456, what should the result be? A float 123.456 or an integer 123456?
 
 This is why SmarterCSV does not handle automatic parsing of floats, integers, money and dates..
 
