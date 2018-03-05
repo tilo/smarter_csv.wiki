@@ -8,7 +8,7 @@ Contents
 
 * [Transmogrify my Data](https://github.com/tilo/smarter_csv/wiki/Transmogrify-my-Data)
 
-* [Header Transformations]()
+* [Header Transformations](https://github.com/tilo/smarter_csv/wiki/Header-Transformations)
 * [Header Validations]()
 * [Data Transformations]()
 * [Hash Transformations]()
