@@ -44,4 +44,4 @@ As with the header_transformations, you can also define custom header_validation
 
 You can always define your own custom Procs to do header validations. 
 
-Check out the sample code in [header_validtions.rb](https://github.com/tilo/smarter_csv/blob/master/lib/smarter_csv/header_validations.rb)
+Check out the sample code in [header_validations.rb](https://github.com/tilo/smarter_csv/blob/master/lib/smarter_csv/header_validations.rb)
