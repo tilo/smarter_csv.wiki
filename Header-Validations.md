@@ -34,6 +34,14 @@ options = {
 }
 ```
 
+In previous versions (only tested against v1.2.6) this is passed in like this:
+
+```
+options = {
+  required_headers: [:email, :manager_email]
+}
+```
+
 If a CSV file does not contain both of these headers after transformation, the validation will throw `SmarterCSV::MissingHeaders`.
 
 The [`invalid_headers_spec.rb`](https://github.com/tilo/smarter_csv/blob/master/spec/smarter_csv/invalid_headers_spec.rb) has some examples on how to use this.
