@@ -18,7 +18,7 @@ As the existing CSV libraries didn't fit my needs, I was writing my own CSV proc
 * [Header Validations](https://github.com/tilo/smarter_csv/wiki/Header-Validations)
 * [Data Transformations](https://github.com/tilo/smarter_csv/wiki/Data-Transformations)
 * [Hash Transformations](https://github.com/tilo/smarter_csv/wiki/Hash-Transformations)
-* [Hash Validations]()
+* [Hash Validations](https://github.com/tilo/smarter_csv/wiki/Hash-Validations)
 
 * [Customize any Transformations or Validations]()
 
