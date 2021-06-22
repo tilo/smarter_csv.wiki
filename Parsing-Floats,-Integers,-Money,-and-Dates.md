@@ -1,4 +1,4 @@
-Floats, Integers, Money, and Dates have one thing in common: their format depends on the locale..
+Floats, Integers, Money, and Dates have one thing in common: their format depends on the locale...
 
 The Wikipedia page explores the different [Date formats by country](https://en.wikipedia.org/wiki/Date_format_by_country) 
 
