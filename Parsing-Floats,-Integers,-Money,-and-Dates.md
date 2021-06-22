@@ -1,10 +1,10 @@
-Floats, Integers, Money, and Dates have one thing in common: their format depends no the locale..
+Floats, Integers, Money, and Dates have one thing in common: their format depends on the locale..
 
 The Wikipedia page explores the different [Date formats by country](https://en.wikipedia.org/wiki/Date_format_by_country) 
 
 This Wikipedia page explores how different countries use different [Decimal Separators](https://en.wikipedia.org/wiki/Decimal_separator) and which character represents the decimal "point".
 
-Check out India and China in the examples below.. you can't even assume that numbers are grouped in triplets.
+Check out India and China in the examples below... you can't even assume that numbers are grouped in triplets.
 
 ```
 |Style	       | Countries | 
@@ -37,7 +37,7 @@ If we were to implement a built-in way to parse European floats like 123,456
 how could we distinguish that from the integer value 123,456 in US notation? 
 So if SmarterCSV would see 123,456, what should the result be? A float 123.456 or an integer 123456?
 
-This is why SmarterCSV does not handle automatic parsing of floats, integers, money and dates..
+This is why SmarterCSV does not handle automatic parsing of floats, integers, money and dates...
 
 **Instead SmarterCSV version 2.0 allows the user to define their own custom Procs to handle hash_transformations**, so country-specific formats can be parsed in a user-defined way if so desired.
 
