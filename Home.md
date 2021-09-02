@@ -20,7 +20,7 @@ As the existing CSV libraries didn't fit my needs, I was writing my own CSV proc
 * [Hash Transformations](https://github.com/tilo/smarter_csv/wiki/Hash-Transformations)
 * [Hash Validations](https://github.com/tilo/smarter_csv/wiki/Hash-Validations)
 
-* [Customize any Transformations or Validations]()
+* Customize any Transformations or Validations
 
 
 * Error Handling
