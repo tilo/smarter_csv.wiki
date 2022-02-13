@@ -9,7 +9,7 @@ You probably don't want to disable this validation.
 
 It checks what the column headers of your CSV file look after transformation, and throws `SmarterCSV::DuplicateHeaders` if there are duplicates.
 
-```
+```ruby
 employee_id,email,first_name,last_name,email,department
 ```
 
@@ -22,13 +22,13 @@ Note: If you manually process such a file, the `:user_provided_headers` option c
 
 Let's say someone uploads this kind of CSV file:
 
-```
+```ruby
 employee_id,email,first_name,last_name,department
 ```
 
 But you really need the `manager_email` column for your application.
 
-```
+```ruby
 options = { 
   header_validations: [ required_headers: [:email,:manager_email] ]
 }
@@ -36,7 +36,7 @@ options = {
 
 In previous versions (only tested against v1.2.6) this is passed in like this:
 
-```
+```ruby
 options = {
   required_headers: [:email, :manager_email]
 }
