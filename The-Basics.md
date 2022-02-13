@@ -2,7 +2,7 @@
 
 If you have a vanilla CSV file which is comma separated, and has standard line endings.
 
-```
+```ruby
 $ cat  /tmp/test.csv
 "CATEGORY " ," FIRST  NAME" , " AGE "
  "Red","John" , " 34 "
@@ -10,7 +10,7 @@ $ cat  /tmp/test.csv
 
 Reading and processing the CSV file is straight-forward, and you get an array of hashes containing the data:
 
-```
+```ruby
 data = SmarterCSV.process( filename )
  => [{:category=>"Red", :first_name=>"John", :age=>"34"}]
 ```
@@ -24,7 +24,7 @@ All this is default behavior, assuming that you want to hand this data to an ORM
 
 This sample file has a few fields empty, and one row without any values.
 
-```
+```ruby
 $ cat /tmp/pets.csv
 first name,last name,dogs,cats,birds,fish
 Dan,McAllister,2,,,
@@ -55,7 +55,7 @@ In this case, there was no data in line 3 - all the values were empty.
 
 ## But my CSV Files are not Comma-Separated
 
-```
+```ruby
 $ cat /tmp/test2.csv
 "CATEGORY";"FIRST--NAME";"AGE"
 "Red";"John";"35"
@@ -63,7 +63,7 @@ $ cat /tmp/test2.csv
 
 To read this file, we just need to tell SmarterCSV which column-separator `col_sep` to use.
 
-```
+```ruby
 data = SmarterCSV.process('/tmp/test.csv', {col_sep: ';'})
  => [{:category=>"Red", :first_name=>"John", :age=>"35"}]
 ```
@@ -74,7 +74,7 @@ Notice how the double-dash becomes an underscore in `:first_name`.
 
 If you don't want symbols as Keys, you can just pass this option in:
 
-```
+```ruby
 data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none, :keys_as_strings]})
  => [{"category"=>"Red", "first_name"=>"John", "age"=>"35"}]
 ```
@@ -89,7 +89,7 @@ There are a couple of database dump formats, which are basically CSV files, but 
 
 SmarterCSV can easily read these files, if configured correctly:
 
-```
+```ruby
 filename = '/tmp/strange_db_dump'   # a file with CRTL-A as col_separator, and with CTRL-B\n as record_separator (hello iTunes!)
 options = {
   :col_sep => "\cA", :row_sep => "\cB\n", :comment_regexp => /^#/, :chunk_size => 100 
@@ -107,7 +107,7 @@ We also ignore any lines which start with the comment regular expression `/^#/`.
 
 ## But I want the RAW headers!
 
-```
+```ruby
 data = SmarterCSV.process('/tmp/test.csv', {header_transformations: [:none]})
  => [{"CATEGORY "=>"Red", " FIRST  NAME"=>"John", " AGE "=>"35"}]
 ```
