@@ -10,7 +10,7 @@ SmarterCSV 2.x has new built-in mechanisms to do transformations and validations
 Both transformations and validations are defined as an array of Procs.
 e.g.
 
-```
+```ruby
 header_transformations: [ :none, :keys_as_strings ]
 ```
 
