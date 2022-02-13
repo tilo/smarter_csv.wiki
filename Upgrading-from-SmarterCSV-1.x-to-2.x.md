@@ -48,7 +48,7 @@ either by using pre-defined ones, or you can even create your own Procs to do cu
 
 ### SmarterCSV 2.x Defaults
 
-```
+```ruby
   {
     header_transformations: [:keys_as_symbols],
     header_validations:   [ :unique_headers ],
@@ -61,7 +61,7 @@ either by using pre-defined ones, or you can even create your own Procs to do cu
 
 ### SmarterCSV 1.x Backwards Compatible Mode
 
-```
+```ruby
   {
      header_transformations: [:keys_as_symbols],
      header_validations: [:unique_headers],
