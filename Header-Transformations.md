@@ -28,7 +28,7 @@ The [`key_mapping_spec.rb`](https://github.com/tilo/smarter_csv/blob/master/spec
 
 You can always define your own custom Procs.
 
-```
+```ruby
 camelcase_headers = Proc.new {|headers|
   headers.map{|x| x.strip.downcase.gsub(/(\s|\-)+/,'_').split('_').map(&:capitalize).join }
 }
