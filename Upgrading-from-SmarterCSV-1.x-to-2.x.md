@@ -11,6 +11,8 @@ Some options changed, some options from 1.x are discontinued with different ways
 
 Smarter CSV 1.x was automatically converting CSV column data which had strings with numerical data into Ruby numbers. That's pretty cool, but might not be safe in some cases - so it's now an optional transformation.
 
+If you have strong opinions about this, please contact me via an issue.
+
 ## Discontinued 1.x Options - no longer available in 2.x
 
 In SmarterCSV 1.x there have been a lot of 1-offs and feature creep around these options, and going forward we'll have a simpler, but more flexible way to address these features.
