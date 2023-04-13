@@ -1,6 +1,10 @@
 
 SmarterCSV 2.x is trying to keep most of the defaults from version 1.2.3.
 
+
+NOTE: we're now at 1.8.3. This page needs to be updated.
+
+
 Some options changed, some options from 1.x are discontinued with different ways to do things, so read on..
 
 ## No more automatic Conversion of Numbers
