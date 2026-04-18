@@ -1,3 +1,7 @@
+* Please use the [Documentation under ./docs in the source code](https://github.com/tilo/smarter_csv/blob/main/docs/_introduction.md)
+
+
+----------
 * THE UNRELEASED VERSION 2.x ATTEMPT is DISCONTINUED
 
 # Why SmarterCSV 2.x Was Not Pursued
